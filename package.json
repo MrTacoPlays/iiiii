@@ -1,0 +1,19 @@
+{
+  "name": "pocket-audiobooks",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Private audiobook player. Books and progress stay on the phone.",
+  "scripts": { "bundle": "node build-web.mjs" },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/preferences": "^6.0.3",
+    "@capacitor/app": "^6.0.2",
+    "@jofr/capacitor-media-session": "^4.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.0",
+    "esbuild": "^0.24.0"
+  }
+}
